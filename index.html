@@ -7,62 +7,6 @@
 <title>CLOUD | Gaming World</title>
 
 
-/* CLOUD NEON ANIMATION */
-
-body {
-  background-image:
-    radial-gradient(
-      circle at 20% 20%,
-      rgba(0,229,255,0.09),
-      transparent 35%
-    ),
-    radial-gradient(
-      circle at 80% 70%,
-      rgba(168,85,247,0.09),
-      transparent 35%
-    );
-  background-attachment: fixed;
-}
-
-.game-card {
-  position: relative;
-  overflow: hidden;
-  animation: cardGlow 3s ease-in-out infinite alternate;
-}
-
-.game-card:first-child {
-  border-color: #00e5ff;
-}
-
-.game-card.bgmi {
-  border-color: #a855f7;
-}
-
-.game-icon {
-  animation: iconFloat 2s ease-in-out infinite;
-}
-
-.game-card:hover {
-  transform: translateY(-10px) scale(1.02);
-}
-
-@keyframes cardGlow {
-  from {
-    box-shadow: 0 0 5px rgba(0,229,255,.15);
-  }
-  to {
-    box-shadow: 0 0 22px rgba(0,229,255,.35);
-  }
-}
-
-@keyframes iconFloat {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-9px);
-  }
-}
 <style>
 * {
   margin: 0;
@@ -336,6 +280,63 @@ footer {
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* CLOUD NEON ANIMATION */
+
+body {
+  background-image:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(0,229,255,0.09),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 80% 70%,
+      rgba(168,85,247,0.09),
+      transparent 35%
+    );
+  background-attachment: fixed;
+}
+
+.game-card {
+  position: relative;
+  overflow: hidden;
+  animation: cardGlow 3s ease-in-out infinite alternate;
+}
+
+.game-card:first-child {
+  border-color: #00e5ff;
+}
+
+.game-card.bgmi {
+  border-color: #a855f7;
+}
+
+.game-icon {
+  animation: iconFloat 2s ease-in-out infinite;
+}
+
+.game-card:hover {
+  transform: translateY(-10px) scale(1.02);
+}
+
+@keyframes cardGlow {
+  from {
+    box-shadow: 0 0 5px rgba(0,229,255,.15);
+  }
+  to {
+    box-shadow: 0 0 22px rgba(0,229,255,.35);
+  }
+}
+
+@keyframes iconFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
   }
 }
 </style>
