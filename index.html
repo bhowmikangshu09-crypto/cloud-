@@ -339,11 +339,59 @@ body {
     transform: translateY(-9px);
   }
 }
+  /* CLOUD LOADER */
+
+#loader {
+  position: fixed;
+  inset: 0;
+  background: #050509;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: loaderFade 2.5s forwards;
+}
+
+#loader h1 {
+  color: #00e5ff;
+  font-size: 45px;
+  text-shadow: 0 0 20px #00e5ff;
+  animation: loaderGlow 1s infinite alternate;
+}
+
+#loader span {
+  color: #a855f7;
+}
+
+#loader p {
+  color: white;
+  letter-spacing: 5px;
+}
+
+@keyframes loaderGlow {
+  to {
+    text-shadow: 0 0 35px #a855f7;
+  }
+}
+
+@keyframes loaderFade {
+  0%, 75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+  }
 </style>
 </head>
 
 <body>
-
+<div id="loader">
+  <h1>CLOUD<span>.</span></h1>
+  <p>LOADING...</p>
+</div>
 <header>
   <div class="logo">CLOUD<span>.</span></div>
 
